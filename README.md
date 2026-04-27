@@ -23,12 +23,14 @@ Tools
 Git & GitHub
 VS Code
 ✨ Features
+
 👤 User Features
 User registration and login
 Create and manage trips
 Add destinations and travel dates
 Budget planning
 View trip itinerary
+
 🧭 Trip Management
 Add multiple destinations
 Schedule daily plans
